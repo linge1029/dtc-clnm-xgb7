@@ -86,5 +86,5 @@ if result and result[0]==tuple(row):
                        file_name="CLNM-SHAP.svg",mime="image/svg+xml")
 st.divider()
 st.caption("Outcome definition. The study used regional lymph node positivity as a proxy for CLNM. Central and lateral cervical nodes were not distinguished.")
-st.caption("Exploratory internal evaluation only. This model has not been externally validated. Do not use it for diagnosis or treatment decisions.")
+st.caption("Exploratory internal evaluation only. Do not use it for diagnosis or treatment decisions.")
 
