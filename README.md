@@ -4,7 +4,7 @@ An English-language Streamlit research calculator for cervical lymph node metast
 
 ## Scope and privacy
 
-Exploratory internal evaluation only. Do not use it for diagnosis or treatment decisions. Use only simulated or appropriately de-identified examples. Inputs are sent to the Streamlit server for inference. This repository contains no individual patient records.
+Do not use it for diagnosis or treatment decisions. Use only simulated or appropriately de-identified examples. Inputs are sent to the Streamlit server for inference. This repository contains no individual patient records.
 
 ## Run
 
